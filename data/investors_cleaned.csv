@@ -1,0 +1,26 @@
+investor_id,investor_name,sector_focus,stage,check_size,geography,thesis,check_size_imputed
+I001,AI Capital 1,ai,pre-seed,2500000,india,"Investing in machine learning, generative AI, intelligent automation and enterprise AI applications.",False
+I002,FinTech Capital 2,fintech,pre-seed,4000000,india,"Supporting digital payments, lending, financial inclusion and innovative financial services.",False
+I003,HealthTech Capital 3,healthtech,pre-seed,2000000,pune,"Investing in digital healthcare, medical technology, diagnostics and patient care solutions.",False
+I004,EdTech Capital 4,edtech,pre-seed,2000000,delhi,"Supporting personalized education, digital learning and workforce skill development.",False
+I005,CleanTech Capital 5,cleantech,pre-seed,5000000,india,"Investing in renewable energy, sustainability, electric mobility and climate technology.",False
+I006,AgriTech Capital 6,agritech,pre-seed,3000000,india,"Supporting precision agriculture, farming technology and agricultural supply chains.",False
+I007,SaaS Capital 7,saas,pre-seed,4000000,chennai,,False
+I008,E-commerce Capital 8,e-commerce,pre-seed,2500000,mumbai,"Supporting digital commerce, online marketplaces, retail technology and logistics.",False
+I009,AI Capital 9,ai,seed,13000000,india,"Investing in machine learning, generative AI, intelligent automation and enterprise AI applications.",False
+I010,FinTech Capital 10,fintech,seed,6000000,hyderabad,"Supporting digital payments, lending, financial inclusion and innovative financial services.",False
+I011,HealthTech Capital 11,healthtech,seed,18500000,unknown,"Investing in digital healthcare, medical technology, diagnostics and patient care solutions.",False
+I012,EdTech Capital 12,edtech,seed,7000000,mumbai,"Supporting personalized education, digital learning and workforce skill development.",False
+I013,CleanTech Capital 13,cleantech,seed,13000000,india,"Investing in renewable energy, sustainability, electric mobility and climate technology.",True
+I014,AgriTech Capital 14,agritech,seed,14500000,bengaluru,"Supporting precision agriculture, farming technology and agricultural supply chains.",False
+I015,SaaS Capital 15,saas,seed,11000000,india,"Investing in scalable cloud software, enterprise productivity and business automation.",False
+I016,E-commerce Capital 16,e-commerce,seed,14500000,india,"Supporting digital commerce, online marketplaces, retail technology and logistics.",False
+I017,AI Capital 17,ai,series a,53500000,pune,"Investing in machine learning, generative AI, intelligent automation and enterprise AI applications.",False
+I018,FinTech Capital 18,fintech,series a,55000000,hyderabad,"Supporting digital payments, lending, financial inclusion and innovative financial services.",False
+I019,HealthTech Capital 19,healthtech,series a,63500000,bengaluru,"Investing in digital healthcare, medical technology, diagnostics and patient care solutions.",False
+I020,EdTech Capital 20,edtech,series a,63500000,india,"Supporting personalized education, digital learning and workforce skill development.",False
+I021,CleanTech Capital 21,cleantech,series a,68000000,pune,"Investing in renewable energy, sustainability, electric mobility and climate technology.",False
+I022,AgriTech Capital 22,agritech,series a,69000000,chennai,"Supporting precision agriculture, farming technology and agricultural supply chains.",False
+I023,SaaS Capital 23,saas,series a,27000000,pune,"Investing in scalable cloud software, enterprise productivity and business automation.",False
+I024,E-commerce Capital 24,e-commerce,series a,47500000,mumbai,"Supporting digital commerce, online marketplaces, retail technology and logistics.",False
+I025,AI Capital 25,ai,pre-seed,4500000,hyderabad,"Investing in machine learning, generative AI, intelligent automation and enterprise AI applications.",False

@@ -1,0 +1,43 @@
+startup_id,startup_name,sector,stage,location,ask_amount,description
+S001,AI Venture 1,  ai ,Series A,Hyderabad,21500000,AI agents for automating enterprise workflows
+S002,AI Venture 2,AI,Series A,Mumbai,35500000,Machine learning platform for predictive analytics
+S003,AI Venture 3,AI,pre-seed,Bengaluru,1500000,Generative AI tools for customer support
+S004,AI Venture 4,AI,Series A,Chennai,77000000,Computer vision solutions for industrial inspection
+S005,AI Venture 5,AI,Series A,  hyderabad ,57500000,AI-powered document processing for businesses
+S006,FinTech Venture 6,FinTech,Seed,Hyderabad,5000000,Digital lending platform for small businesses
+S007,FinTech Venture 7,FinTech,Pre-Seed,Bengaluru,2500000,
+S008,FinTech Venture 8,FinTech,Series A,Pune,21500000,Secure digital payment infrastructure
+S009,FinTech Venture 9,FinTech,Series A,Bengaluru,"₹65,500,000",AI-powered fraud detection for financial institutions
+S010,FinTech Venture 10,FinTech,Series A,Chennai,54500000,Personal finance and budgeting application
+S011,HealthTech Venture 11,fintech ,Seed,Bengaluru,12000000,Remote patient monitoring using wearable devices
+S012,HealthTech Venture 12,HealthTech,Series A,Mumbai,71500000,AI-assisted medical diagnosis platform
+S013,HealthTech Venture 13,HealthTech,Pre-Seed,,4000000,Digital appointment and healthcare management system
+S014,HealthTech Venture 14,HealthTech,Seed,Mumbai,7000000,Personalized healthcare analytics platform
+S015,HealthTech Venture 15,HealthTech,Pre-Seed,Mumbai,,Telemedicine platform for underserved communities
+S016,EdTech Venture 16,EdTech,Pre-Seed,Delhi,1500000,Personalized learning platform for students
+S017,EdTech Venture 17,EdTech,Seed,Mumbai,14500000,AI-powered tutoring and assessment tools
+S018,EdTech Venture 18,EdTech,Seed,Hyderabad,16500000,Online professional skill development platform
+S019,EdTech Venture 19,EdTech,Seed,Pune,6500000,Interactive STEM education application
+S020,EdTech Venture 20,EdTech,Seed,Hyderabad,13500000,Learning management software for schools
+S021,CleanTech Venture 21,CleanTech,Seed,Chennai,14500000,Solar energy monitoring and optimization platform
+S022,CleanTech Venture 22,CleanTech,Seed,Pune,8000000,Electric vehicle charging infrastructure
+S023,CleanTech Venture 23,CleanTech,Series A,Hyderabad,22500000,Smart waste management and recycling solutions
+S024,CleanTech Venture 24,CleanTech,Series A,Bengaluru,69000000,Carbon emission tracking software
+S025,CleanTech Venture 25,CleanTech,Seed,Hyderabad,18500000,Energy-efficient solutions for manufacturing
+S026,AgriTech Venture 26,AgriTech,Pre-Seed,Hyderabad,4000000,Precision farming using satellite imagery
+S027,AgriTech Venture 27,AgriTech,Seed,Delhi,15000000,AI-powered crop disease detection
+S028,AgriTech Venture 28,AgriTech,Seed,Bengaluru,10500000,Digital marketplace connecting farmers and buyers
+S029,AgriTech Venture 29,AgriTech,Seed,Bengaluru,15500000,Smart irrigation and water management systems
+S030,AgriTech Venture 30,AgriTech,Seed,Chennai,19500000,Agricultural supply chain analytics platform
+S031,SaaS Venture 31,SaaS,Series A,Chennai,24500000,Cloud-based enterprise resource planning software
+S032,SaaS Venture 32,SaaS,Series A,Chennai,30500000,Customer relationship management platform
+S033,SaaS Venture 33,SaaS,Series A,Chennai,35500000,Automated human resource management tools
+S034,SaaS Venture 34,SaaS,Pre-Seed,Delhi,4000000,Business intelligence and reporting software
+S035,SaaS Venture 35,SaaS,Seed,Chennai,16000000,Collaborative project management platform
+S036,E-commerce Venture 36,E-commerce,Series A,Bengaluru,63500000,Online marketplace for sustainable products
+S037,E-commerce Venture 37,E-commerce,Seed,Hyderabad,8500000,Personalized product recommendation platform
+S038,E-commerce Venture 38,E-commerce,Pre-Seed,Mumbai,4000000,Inventory management for online retailers
+S039,E-commerce Venture 39,E-commerce,Seed,Hyderabad,8000000,Direct-to-consumer commerce infrastructure
+S040,E-commerce Venture 40,E-commerce,Series A,Chennai,40000000,Last-mile delivery optimization for retailers
+S002,AI Venture 2,AI,Series A,Mumbai,35500000,Machine learning platform for predictive analytics
+S006,FinTech Venture 6,FinTech,Seed,Hyderabad,5000000,Digital lending platform for small businesses

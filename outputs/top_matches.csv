@@ -1,0 +1,121 @@
+startup_id,startup_name,rank,investor_id,investor_name,match_score,startup_sector,startup_stage,startup_location,ask_amount,ask_amount_imputed,investor_sector,investor_stage,investor_geography,check_size,check_size_imputed,semantic_score,sector_score,stage_score,amount_score,geography_score
+S001,AI Venture 1,1,I009,AI Capital 9,66.9,ai,series a,hyderabad,21500000,False,ai,seed,india,13000000,False,0.5083,1.0,0.5,0.6047,1.0
+S001,AI Venture 1,2,I017,AI Capital 17,61.36,ai,series a,hyderabad,21500000,False,ai,series a,pune,53500000,False,0.5083,1.0,1.0,0.4019,0.0
+S001,AI Venture 1,3,I025,AI Capital 25,53.47,ai,series a,hyderabad,21500000,False,ai,pre-seed,hyderabad,4500000,False,0.5083,1.0,0.0,0.2093,1.0
+S002,AI Venture 2,1,I017,AI Capital 17,71.77,ai,series a,mumbai,35500000,False,ai,series a,pune,53500000,False,0.6705,1.0,1.0,0.6636,0.0
+S002,AI Venture 2,2,I009,AI Capital 9,69.81,ai,series a,mumbai,35500000,False,ai,seed,india,13000000,False,0.6705,1.0,0.5,0.3662,1.0
+S002,AI Venture 2,3,I001,AI Capital 1,57.88,ai,series a,mumbai,35500000,False,ai,pre-seed,india,2500000,False,0.6705,1.0,0.0,0.0704,1.0
+S003,AI Venture 3,1,I001,AI Capital 1,76.82,ai,pre-seed,bengaluru,1500000,False,ai,pre-seed,india,2500000,False,0.5704,1.0,1.0,0.6,1.0
+S003,AI Venture 3,2,I025,AI Capital 25,62.82,ai,pre-seed,bengaluru,1500000,False,ai,pre-seed,hyderabad,4500000,False,0.5704,1.0,1.0,0.3333,0.0
+S003,AI Venture 3,3,I009,AI Capital 9,62.05,ai,pre-seed,bengaluru,1500000,False,ai,seed,india,13000000,False,0.5704,1.0,0.5,0.1154,1.0
+S004,AI Venture 4,1,I017,AI Capital 17,66.82,ai,series a,chennai,77000000,False,ai,series a,pune,53500000,False,0.535,1.0,1.0,0.6948,0.0
+S004,AI Venture 4,2,I009,AI Capital 9,61.43,ai,series a,chennai,77000000,False,ai,seed,india,13000000,False,0.535,1.0,0.5,0.1688,1.0
+S004,AI Venture 4,3,I022,AgriTech Capital 22,52.15,ai,series a,chennai,77000000,False,agritech,series a,chennai,69000000,False,0.3426,0.0,1.0,0.8961,1.0
+S005,AI Venture 5,1,I017,AI Capital 17,68.74,ai,series a,hyderabad,57500000,False,ai,series a,pune,53500000,False,0.4945,1.0,1.0,0.9304,0.0
+S005,AI Venture 5,2,I009,AI Capital 9,60.67,ai,series a,hyderabad,57500000,False,ai,seed,india,13000000,False,0.4945,1.0,0.5,0.2261,1.0
+S005,AI Venture 5,3,I018,FinTech Capital 18,51.46,ai,series a,hyderabad,57500000,False,fintech,series a,hyderabad,55000000,False,0.3028,0.0,1.0,0.9565,1.0
+S006,FinTech Venture 6,1,I010,FinTech Capital 10,90.92,fintech,seed,hyderabad,5000000,False,fintech,seed,hyderabad,6000000,False,0.8356,1.0,1.0,0.8333,1.0
+S006,FinTech Venture 6,2,I002,FinTech Capital 2,82.92,fintech,seed,hyderabad,5000000,False,fintech,pre-seed,india,4000000,False,0.8356,1.0,0.5,0.8,1.0
+S006,FinTech Venture 6,3,I018,FinTech Capital 18,72.29,fintech,seed,hyderabad,5000000,False,fintech,series a,hyderabad,55000000,False,0.8356,1.0,0.5,0.0909,1.0
+S007,FinTech Venture 7,1,I002,FinTech Capital 2,85.78,fintech,pre-seed,bengaluru,2500000,False,fintech,pre-seed,india,4000000,False,0.7852,1.0,1.0,0.625,1.0
+S007,FinTech Venture 7,2,I010,FinTech Capital 10,65.16,fintech,pre-seed,bengaluru,2500000,False,fintech,seed,hyderabad,6000000,False,0.7852,1.0,0.5,0.4167,0.0
+S007,FinTech Venture 7,3,I001,AI Capital 1,57.92,fintech,pre-seed,bengaluru,2500000,False,ai,pre-seed,india,2500000,False,0.4479,0.0,1.0,1.0,1.0
+S008,FinTech Venture 8,1,I018,FinTech Capital 18,71.47,fintech,series a,pune,21500000,False,fintech,series a,hyderabad,55000000,False,0.7651,1.0,1.0,0.3909,0.0
+S008,FinTech Venture 8,2,I002,FinTech Capital 2,63.4,fintech,series a,pune,21500000,False,fintech,pre-seed,india,4000000,False,0.7651,1.0,0.0,0.186,1.0
+S008,FinTech Venture 8,3,I010,FinTech Capital 10,62.29,fintech,series a,pune,21500000,False,fintech,seed,hyderabad,6000000,False,0.7651,1.0,0.5,0.2791,0.0
+S009,FinTech Venture 9,1,I018,FinTech Capital 18,70.05,fintech,series a,bengaluru,65500000,False,fintech,series a,hyderabad,55000000,False,0.5613,1.0,1.0,0.8397,0.0
+S009,FinTech Venture 9,2,I002,FinTech Capital 2,53.37,fintech,series a,bengaluru,65500000,False,fintech,pre-seed,india,4000000,False,0.5613,1.0,0.0,0.0611,1.0
+S009,FinTech Venture 9,3,I019,HealthTech Capital 19,52.7,fintech,series a,bengaluru,65500000,False,healthtech,series a,bengaluru,63500000,False,0.329,0.0,1.0,0.9695,1.0
+S010,FinTech Venture 10,1,I018,FinTech Capital 18,78.59,fintech,series a,chennai,54500000,False,fintech,series a,hyderabad,55000000,False,0.7181,1.0,1.0,0.9909,0.0
+S010,FinTech Venture 10,2,I002,FinTech Capital 2,59.83,fintech,series a,chennai,54500000,False,fintech,pre-seed,india,4000000,False,0.7181,1.0,0.0,0.0734,1.0
+S010,FinTech Venture 10,3,I010,FinTech Capital 10,57.88,fintech,series a,chennai,54500000,False,fintech,seed,hyderabad,6000000,False,0.7181,1.0,0.5,0.1101,0.0
+S011,HealthTech Venture 11,1,I002,FinTech Capital 2,58.43,fintech,seed,bengaluru,12000000,False,fintech,pre-seed,india,4000000,False,0.3982,1.0,0.5,0.3333,1.0
+S011,HealthTech Venture 11,2,I010,FinTech Capital 10,58.43,fintech,seed,bengaluru,12000000,False,fintech,seed,hyderabad,6000000,False,0.3982,1.0,1.0,0.5,0.0
+S011,HealthTech Venture 11,3,I015,SaaS Capital 15,50.27,fintech,seed,bengaluru,12000000,False,saas,seed,india,11000000,False,0.288,0.0,1.0,0.9167,1.0
+S012,HealthTech Venture 12,1,I019,HealthTech Capital 19,73.23,healthtech,series a,mumbai,71500000,False,healthtech,series a,bengaluru,63500000,False,0.6226,1.0,1.0,0.8881,0.0
+S012,HealthTech Venture 12,2,I011,HealthTech Capital 11,56.29,healthtech,series a,mumbai,71500000,False,healthtech,seed,unknown,18500000,False,0.6226,1.0,0.5,0.2587,0.0
+S012,HealthTech Venture 12,3,I020,EdTech Capital 20,51.76,healthtech,series a,mumbai,71500000,False,edtech,series a,india,63500000,False,0.336,0.0,1.0,0.8881,1.0
+S013,HealthTech Venture 13,1,I003,HealthTech Capital 3,70.87,healthtech,pre-seed,unknown,4000000,False,healthtech,pre-seed,pune,2000000,False,0.7093,1.0,1.0,0.5,0.0
+S013,HealthTech Venture 13,2,I011,HealthTech Capital 11,59.11,healthtech,pre-seed,unknown,4000000,False,healthtech,seed,unknown,18500000,False,0.7093,1.0,0.5,0.2162,0.0
+S013,HealthTech Venture 13,3,I019,HealthTech Capital 19,49.32,healthtech,pre-seed,unknown,4000000,False,healthtech,series a,bengaluru,63500000,False,0.7093,1.0,0.0,0.063,0.0
+S014,HealthTech Venture 14,1,I011,HealthTech Capital 11,63.72,healthtech,seed,mumbai,7000000,False,healthtech,seed,unknown,18500000,False,0.576,1.0,1.0,0.3784,0.0
+S014,HealthTech Venture 14,2,I003,HealthTech Capital 3,54.83,healthtech,seed,mumbai,7000000,False,healthtech,pre-seed,pune,2000000,False,0.576,1.0,0.5,0.2857,0.0
+S014,HealthTech Venture 14,3,I012,EdTech Capital 12,54.35,healthtech,seed,mumbai,7000000,False,edtech,seed,mumbai,7000000,False,0.3587,0.0,1.0,1.0,1.0
+S015,HealthTech Venture 15,1,I003,HealthTech Capital 3,62.42,healthtech,pre-seed,mumbai,4000000,True,healthtech,pre-seed,pune,2000000,False,0.5917,1.0,1.0,0.25,0.0
+S015,HealthTech Venture 15,2,I011,HealthTech Capital 11,52.79,healthtech,pre-seed,mumbai,4000000,True,healthtech,seed,unknown,18500000,False,0.5917,1.0,0.5,0.1081,0.0
+S015,HealthTech Venture 15,3,I002,FinTech Capital 2,49.13,healthtech,pre-seed,mumbai,4000000,True,fintech,pre-seed,india,4000000,False,0.4157,0.0,1.0,0.5,1.0
+S016,EdTech Venture 16,1,I004,EdTech Capital 4,86.43,edtech,pre-seed,delhi,1500000,False,edtech,pre-seed,delhi,2000000,False,0.7544,1.0,1.0,0.75,1.0
+S016,EdTech Venture 16,2,I012,EdTech Capital 12,60.89,edtech,pre-seed,delhi,1500000,False,edtech,seed,mumbai,7000000,False,0.7544,1.0,0.5,0.2143,0.0
+S016,EdTech Venture 16,3,I020,EdTech Capital 20,60.53,edtech,pre-seed,delhi,1500000,False,edtech,series a,india,63500000,False,0.7544,1.0,0.0,0.0236,1.0
+S017,EdTech Venture 17,1,I012,EdTech Capital 12,77.09,edtech,seed,mumbai,14500000,False,edtech,seed,mumbai,7000000,False,0.6211,1.0,1.0,0.4828,1.0
+S017,EdTech Venture 17,2,I020,EdTech Capital 20,65.77,edtech,seed,mumbai,14500000,False,edtech,series a,india,63500000,False,0.6211,1.0,0.5,0.2283,1.0
+S017,EdTech Venture 17,3,I009,AI Capital 9,59.94,edtech,seed,mumbai,14500000,False,ai,seed,india,13000000,False,0.5372,0.0,1.0,0.8966,1.0
+S018,EdTech Venture 18,1,I020,EdTech Capital 20,72.86,edtech,seed,hyderabad,16500000,False,edtech,series a,india,63500000,False,0.7866,1.0,0.5,0.2598,1.0
+S018,EdTech Venture 18,2,I012,EdTech Capital 12,72.83,edtech,seed,hyderabad,16500000,False,edtech,seed,mumbai,7000000,False,0.7866,1.0,1.0,0.4242,0.0
+S018,EdTech Venture 18,3,I004,EdTech Capital 4,60.78,edtech,seed,hyderabad,16500000,False,edtech,pre-seed,delhi,2000000,False,0.7866,1.0,0.5,0.1212,0.0
+S019,EdTech Venture 19,1,I012,EdTech Capital 12,77.53,edtech,seed,pune,6500000,False,edtech,seed,mumbai,7000000,False,0.7151,1.0,1.0,0.9286,0.0
+S019,EdTech Venture 19,2,I020,EdTech Capital 20,67.64,edtech,seed,pune,6500000,False,edtech,series a,india,63500000,False,0.7151,1.0,0.5,0.1024,1.0
+S019,EdTech Venture 19,3,I004,EdTech Capital 4,60.72,edtech,seed,pune,6500000,False,edtech,pre-seed,delhi,2000000,False,0.7151,1.0,0.5,0.3077,0.0
+S020,EdTech Venture 20,1,I012,EdTech Capital 12,69.31,edtech,seed,hyderabad,13500000,False,edtech,seed,mumbai,7000000,False,0.6634,1.0,1.0,0.5185,0.0
+S020,EdTech Venture 20,2,I020,EdTech Capital 20,67.22,edtech,seed,hyderabad,13500000,False,edtech,series a,india,63500000,False,0.6634,1.0,0.5,0.2126,1.0
+S020,EdTech Venture 20,3,I016,E-commerce Capital 16,57.63,edtech,seed,hyderabad,13500000,False,e-commerce,seed,india,14500000,False,0.4667,0.0,1.0,0.931,1.0
+S021,CleanTech Venture 21,1,I013,CleanTech Capital 13,77.05,cleantech,seed,chennai,14500000,False,cleantech,seed,india,13000000,True,0.6331,1.0,1.0,0.4483,1.0
+S021,CleanTech Venture 21,2,I005,CleanTech Capital 5,68.0,cleantech,seed,chennai,14500000,False,cleantech,pre-seed,india,5000000,False,0.6331,1.0,0.5,0.3448,1.0
+S021,CleanTech Venture 21,3,I021,CleanTech Capital 21,56.02,cleantech,seed,chennai,14500000,False,cleantech,series a,pune,68000000,False,0.6331,1.0,0.5,0.2132,0.0
+S022,CleanTech Venture 22,1,I013,CleanTech Capital 13,75.64,cleantech,seed,pune,8000000,False,cleantech,seed,india,13000000,True,0.6507,1.0,1.0,0.3077,1.0
+S022,CleanTech Venture 22,2,I005,CleanTech Capital 5,72.9,cleantech,seed,pune,8000000,False,cleantech,pre-seed,india,5000000,False,0.6507,1.0,0.5,0.625,1.0
+S022,CleanTech Venture 22,3,I021,CleanTech Capital 21,65.29,cleantech,seed,pune,8000000,False,cleantech,series a,pune,68000000,False,0.6507,1.0,0.5,0.1176,1.0
+S023,CleanTech Venture 23,1,I013,CleanTech Capital 13,66.0,cleantech,series a,hyderabad,22500000,False,cleantech,seed,india,13000000,True,0.604,1.0,0.5,0.2889,1.0
+S023,CleanTech Venture 23,2,I021,CleanTech Capital 21,64.13,cleantech,series a,hyderabad,22500000,False,cleantech,series a,pune,68000000,False,0.604,1.0,1.0,0.3309,0.0
+S023,CleanTech Venture 23,3,I005,CleanTech Capital 5,57.5,cleantech,series a,hyderabad,22500000,False,cleantech,pre-seed,india,5000000,False,0.604,1.0,0.0,0.2222,1.0
+S024,CleanTech Venture 24,1,I021,CleanTech Capital 21,75.81,cleantech,series a,bengaluru,69000000,False,cleantech,series a,pune,68000000,False,0.6506,1.0,1.0,0.9855,0.0
+S024,CleanTech Venture 24,2,I013,CleanTech Capital 13,64.94,cleantech,series a,bengaluru,69000000,False,cleantech,seed,india,13000000,True,0.6506,1.0,0.5,0.0942,1.0
+S024,CleanTech Venture 24,3,I005,CleanTech Capital 5,57.11,cleantech,series a,bengaluru,69000000,False,cleantech,pre-seed,india,5000000,False,0.6506,1.0,0.0,0.0725,1.0
+S025,CleanTech Venture 25,1,I013,CleanTech Capital 13,78.43,cleantech,seed,hyderabad,18500000,False,cleantech,seed,india,13000000,True,0.7039,1.0,1.0,0.3514,1.0
+S025,CleanTech Venture 25,2,I005,CleanTech Capital 5,69.71,cleantech,seed,hyderabad,18500000,False,cleantech,pre-seed,india,5000000,False,0.7039,1.0,0.5,0.2703,1.0
+S025,CleanTech Venture 25,3,I021,CleanTech Capital 21,59.74,cleantech,seed,hyderabad,18500000,False,cleantech,series a,pune,68000000,False,0.7039,1.0,0.5,0.2721,0.0
+S026,AgriTech Venture 26,1,I006,AgriTech Capital 6,85.58,agritech,pre-seed,hyderabad,4000000,False,agritech,pre-seed,india,3000000,False,0.7332,1.0,1.0,0.75,1.0
+S026,AgriTech Venture 26,2,I014,AgriTech Capital 14,60.97,agritech,pre-seed,hyderabad,4000000,False,agritech,seed,bengaluru,14500000,False,0.7332,1.0,0.5,0.2759,0.0
+S026,AgriTech Venture 26,3,I025,AI Capital 25,52.03,agritech,pre-seed,hyderabad,4000000,False,ai,pre-seed,hyderabad,4500000,False,0.3423,0.0,1.0,0.8889,1.0
+S027,AgriTech Venture 27,1,I014,AgriTech Capital 14,72.71,agritech,seed,delhi,15000000,False,agritech,seed,bengaluru,14500000,False,0.5803,1.0,1.0,0.9667,0.0
+S027,AgriTech Venture 27,2,I006,AgriTech Capital 6,63.71,agritech,seed,delhi,15000000,False,agritech,pre-seed,india,3000000,False,0.5803,1.0,0.5,0.2,1.0
+S027,AgriTech Venture 27,3,I009,AI Capital 9,56.7,agritech,seed,delhi,15000000,False,ai,seed,india,13000000,False,0.4675,0.0,1.0,0.8667,1.0
+S028,AgriTech Venture 28,1,I014,AgriTech Capital 14,86.51,agritech,seed,bengaluru,10500000,False,agritech,seed,bengaluru,14500000,False,0.7663,1.0,1.0,0.7241,1.0
+S028,AgriTech Venture 28,2,I006,AgriTech Capital 6,72.44,agritech,seed,bengaluru,10500000,False,agritech,pre-seed,india,3000000,False,0.7663,1.0,0.5,0.2857,1.0
+S028,AgriTech Venture 28,3,I022,AgriTech Capital 22,60.43,agritech,seed,bengaluru,10500000,False,agritech,series a,chennai,69000000,False,0.7663,1.0,0.5,0.1522,0.0
+S029,AgriTech Venture 29,1,I014,AgriTech Capital 14,85.62,agritech,seed,bengaluru,15500000,False,agritech,seed,bengaluru,14500000,False,0.6646,1.0,1.0,0.9355,1.0
+S029,AgriTech Venture 29,2,I006,AgriTech Capital 6,66.99,agritech,seed,bengaluru,15500000,False,agritech,pre-seed,india,3000000,False,0.6646,1.0,0.5,0.1935,1.0
+S029,AgriTech Venture 29,3,I022,AgriTech Capital 22,57.45,agritech,seed,bengaluru,15500000,False,agritech,series a,chennai,69000000,False,0.6646,1.0,0.5,0.2246,0.0
+S030,AgriTech Venture 30,1,I014,AgriTech Capital 14,77.33,agritech,seed,chennai,19500000,False,agritech,seed,bengaluru,14500000,False,0.7795,1.0,1.0,0.7436,0.0
+S030,AgriTech Venture 30,2,I022,AgriTech Capital 22,72.92,agritech,seed,chennai,19500000,False,agritech,series a,chennai,69000000,False,0.7795,1.0,0.5,0.2826,1.0
+S030,AgriTech Venture 30,3,I006,AgriTech Capital 6,70.99,agritech,seed,chennai,19500000,False,agritech,pre-seed,india,3000000,False,0.7795,1.0,0.5,0.1538,1.0
+S031,SaaS Venture 31,1,I023,SaaS Capital 23,78.9,saas,series a,chennai,24500000,False,saas,series a,pune,27000000,False,0.7572,1.0,1.0,0.9074,0.0
+S031,SaaS Venture 31,2,I015,SaaS Capital 15,74.52,saas,series a,chennai,24500000,False,saas,seed,india,11000000,False,0.7572,1.0,0.5,0.449,1.0
+S031,SaaS Venture 31,3,I007,SaaS Capital 7,57.37,saas,series a,chennai,24500000,False,saas,pre-seed,chennai,4000000,False,0.623,1.0,0.0,0.1633,1.0
+S032,SaaS Venture 32,1,I023,SaaS Capital 23,72.99,saas,series a,chennai,30500000,False,saas,series a,pune,27000000,False,0.6179,1.0,1.0,0.8852,0.0
+S032,SaaS Venture 32,2,I015,SaaS Capital 15,67.62,saas,series a,chennai,30500000,False,saas,seed,india,11000000,False,0.6179,1.0,0.5,0.3607,1.0
+S032,SaaS Venture 32,3,I007,SaaS Capital 7,60.01,saas,series a,chennai,30500000,False,saas,pre-seed,chennai,4000000,False,0.701,1.0,0.0,0.1311,1.0
+S033,SaaS Venture 33,1,I023,SaaS Capital 23,72.41,saas,series a,chennai,35500000,False,saas,series a,pune,27000000,False,0.6499,1.0,1.0,0.7606,0.0
+S033,SaaS Venture 33,2,I015,SaaS Capital 15,68.15,saas,series a,chennai,35500000,False,saas,seed,india,11000000,False,0.6499,1.0,0.5,0.3099,1.0
+S033,SaaS Venture 33,3,I007,SaaS Capital 7,57.37,saas,series a,chennai,35500000,False,saas,pre-seed,chennai,4000000,False,0.642,1.0,0.0,0.1127,1.0
+S034,SaaS Venture 34,1,I007,SaaS Capital 7,76.7,saas,pre-seed,delhi,4000000,False,saas,pre-seed,chennai,4000000,False,0.6675,1.0,1.0,1.0,0.0
+S034,SaaS Venture 34,2,I015,SaaS Capital 15,70.07,saas,pre-seed,delhi,4000000,False,saas,seed,india,11000000,False,0.6778,1.0,0.5,0.3636,1.0
+S034,SaaS Venture 34,3,I002,FinTech Capital 2,53.67,saas,pre-seed,delhi,4000000,False,fintech,pre-seed,india,4000000,False,0.3418,0.0,1.0,1.0,1.0
+S035,SaaS Venture 35,1,I015,SaaS Capital 15,81.43,saas,seed,chennai,16000000,False,saas,seed,india,11000000,False,0.6529,1.0,1.0,0.6875,1.0
+S035,SaaS Venture 35,2,I007,SaaS Capital 7,69.53,saas,seed,chennai,16000000,False,saas,pre-seed,chennai,4000000,False,0.7069,1.0,0.5,0.25,1.0
+S035,SaaS Venture 35,3,I023,SaaS Capital 23,62.5,saas,seed,chennai,16000000,False,saas,series a,pune,27000000,False,0.6529,1.0,0.5,0.5926,0.0
+S036,E-commerce Venture 36,1,I024,E-commerce Capital 24,76.83,e-commerce,series a,bengaluru,63500000,False,e-commerce,series a,mumbai,47500000,False,0.7653,1.0,1.0,0.748,0.0
+S036,E-commerce Venture 36,2,I016,E-commerce Capital 16,71.54,e-commerce,series a,bengaluru,63500000,False,e-commerce,seed,india,14500000,False,0.7653,1.0,0.5,0.2283,1.0
+S036,E-commerce Venture 36,3,I019,HealthTech Capital 19,56.82,e-commerce,series a,bengaluru,63500000,False,healthtech,series a,bengaluru,63500000,False,0.4205,0.0,1.0,1.0,1.0
+S037,E-commerce Venture 37,1,I016,E-commerce Capital 16,76.67,e-commerce,seed,hyderabad,8500000,False,e-commerce,seed,india,14500000,False,0.5718,1.0,1.0,0.5862,1.0
+S037,E-commerce Venture 37,2,I008,E-commerce Capital 8,54.78,e-commerce,seed,hyderabad,8500000,False,e-commerce,pre-seed,mumbai,2500000,False,0.5718,1.0,0.5,0.2941,0.0
+S037,E-commerce Venture 37,3,I024,E-commerce Capital 24,53.06,e-commerce,seed,hyderabad,8500000,False,e-commerce,series a,mumbai,47500000,False,0.5718,1.0,0.5,0.1789,0.0
+S038,E-commerce Venture 38,1,I008,E-commerce Capital 8,83.77,e-commerce,pre-seed,mumbai,4000000,False,e-commerce,pre-seed,mumbai,2500000,False,0.7349,1.0,1.0,0.625,1.0
+S038,E-commerce Venture 38,2,I016,E-commerce Capital 16,71.03,e-commerce,pre-seed,mumbai,4000000,False,e-commerce,seed,india,14500000,False,0.7349,1.0,0.5,0.2759,1.0
+S038,E-commerce Venture 38,3,I024,E-commerce Capital 24,60.66,e-commerce,pre-seed,mumbai,4000000,False,e-commerce,series a,mumbai,47500000,False,0.7349,1.0,0.0,0.0842,1.0
+S039,E-commerce Venture 39,1,I016,E-commerce Capital 16,82.44,e-commerce,seed,hyderabad,8000000,False,e-commerce,seed,india,14500000,False,0.7291,1.0,1.0,0.5517,1.0
+S039,E-commerce Venture 39,2,I008,E-commerce Capital 8,61.35,e-commerce,seed,hyderabad,8000000,False,e-commerce,pre-seed,mumbai,2500000,False,0.7291,1.0,0.5,0.3125,0.0
+S039,E-commerce Venture 39,3,I024,E-commerce Capital 24,59.19,e-commerce,seed,hyderabad,8000000,False,e-commerce,series a,mumbai,47500000,False,0.7291,1.0,0.5,0.1684,0.0
+S040,E-commerce Venture 40,1,I024,E-commerce Capital 24,70.76,e-commerce,series a,chennai,40000000,False,e-commerce,series a,mumbai,47500000,False,0.5781,1.0,1.0,0.8421,0.0
+S040,E-commerce Venture 40,2,I016,E-commerce Capital 16,66.06,e-commerce,series a,chennai,40000000,False,e-commerce,seed,india,14500000,False,0.5781,1.0,0.5,0.3625,1.0
+S040,E-commerce Venture 40,3,I022,AgriTech Capital 22,44.38,e-commerce,series a,chennai,40000000,False,agritech,series a,chennai,69000000,False,0.2671,0.0,1.0,0.5797,1.0

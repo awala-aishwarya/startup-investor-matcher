@@ -1,0 +1,41 @@
+startup_id,startup_name,sector,stage,location,ask_amount,description,ask_amount_imputed
+S001,AI Venture 1,ai,series a,hyderabad,21500000,AI agents for automating enterprise workflows,False
+S002,AI Venture 2,ai,series a,mumbai,35500000,Machine learning platform for predictive analytics,False
+S003,AI Venture 3,ai,pre-seed,bengaluru,1500000,Generative AI tools for customer support,False
+S004,AI Venture 4,ai,series a,chennai,77000000,Computer vision solutions for industrial inspection,False
+S005,AI Venture 5,ai,series a,hyderabad,57500000,AI-powered document processing for businesses,False
+S006,FinTech Venture 6,fintech,seed,hyderabad,5000000,Digital lending platform for small businesses,False
+S007,FinTech Venture 7,fintech,pre-seed,bengaluru,2500000,,False
+S008,FinTech Venture 8,fintech,series a,pune,21500000,Secure digital payment infrastructure,False
+S009,FinTech Venture 9,fintech,series a,bengaluru,65500000,AI-powered fraud detection for financial institutions,False
+S010,FinTech Venture 10,fintech,series a,chennai,54500000,Personal finance and budgeting application,False
+S011,HealthTech Venture 11,fintech,seed,bengaluru,12000000,Remote patient monitoring using wearable devices,False
+S012,HealthTech Venture 12,healthtech,series a,mumbai,71500000,AI-assisted medical diagnosis platform,False
+S013,HealthTech Venture 13,healthtech,pre-seed,unknown,4000000,Digital appointment and healthcare management system,False
+S014,HealthTech Venture 14,healthtech,seed,mumbai,7000000,Personalized healthcare analytics platform,False
+S015,HealthTech Venture 15,healthtech,pre-seed,mumbai,4000000,Telemedicine platform for underserved communities,True
+S016,EdTech Venture 16,edtech,pre-seed,delhi,1500000,Personalized learning platform for students,False
+S017,EdTech Venture 17,edtech,seed,mumbai,14500000,AI-powered tutoring and assessment tools,False
+S018,EdTech Venture 18,edtech,seed,hyderabad,16500000,Online professional skill development platform,False
+S019,EdTech Venture 19,edtech,seed,pune,6500000,Interactive STEM education application,False
+S020,EdTech Venture 20,edtech,seed,hyderabad,13500000,Learning management software for schools,False
+S021,CleanTech Venture 21,cleantech,seed,chennai,14500000,Solar energy monitoring and optimization platform,False
+S022,CleanTech Venture 22,cleantech,seed,pune,8000000,Electric vehicle charging infrastructure,False
+S023,CleanTech Venture 23,cleantech,series a,hyderabad,22500000,Smart waste management and recycling solutions,False
+S024,CleanTech Venture 24,cleantech,series a,bengaluru,69000000,Carbon emission tracking software,False
+S025,CleanTech Venture 25,cleantech,seed,hyderabad,18500000,Energy-efficient solutions for manufacturing,False
+S026,AgriTech Venture 26,agritech,pre-seed,hyderabad,4000000,Precision farming using satellite imagery,False
+S027,AgriTech Venture 27,agritech,seed,delhi,15000000,AI-powered crop disease detection,False
+S028,AgriTech Venture 28,agritech,seed,bengaluru,10500000,Digital marketplace connecting farmers and buyers,False
+S029,AgriTech Venture 29,agritech,seed,bengaluru,15500000,Smart irrigation and water management systems,False
+S030,AgriTech Venture 30,agritech,seed,chennai,19500000,Agricultural supply chain analytics platform,False
+S031,SaaS Venture 31,saas,series a,chennai,24500000,Cloud-based enterprise resource planning software,False
+S032,SaaS Venture 32,saas,series a,chennai,30500000,Customer relationship management platform,False
+S033,SaaS Venture 33,saas,series a,chennai,35500000,Automated human resource management tools,False
+S034,SaaS Venture 34,saas,pre-seed,delhi,4000000,Business intelligence and reporting software,False
+S035,SaaS Venture 35,saas,seed,chennai,16000000,Collaborative project management platform,False
+S036,E-commerce Venture 36,e-commerce,series a,bengaluru,63500000,Online marketplace for sustainable products,False
+S037,E-commerce Venture 37,e-commerce,seed,hyderabad,8500000,Personalized product recommendation platform,False
+S038,E-commerce Venture 38,e-commerce,pre-seed,mumbai,4000000,Inventory management for online retailers,False
+S039,E-commerce Venture 39,e-commerce,seed,hyderabad,8000000,Direct-to-consumer commerce infrastructure,False
+S040,E-commerce Venture 40,e-commerce,series a,chennai,40000000,Last-mile delivery optimization for retailers,False
